@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a1425">
+  <meta name="description" content="SAWVERA — food with a little more feeling. Discover beautiful African, Western and Asian dishes.">
+  <title>SAWVERA — Food with a little more feeling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little joy, delivered to your door <span>✦</span> Orders over <strong id="minimum-order">$50.00</strong> ship with love</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SAWVERA home"><span class="brand-mark">S</span><span>SAWVERA<small>GOOD FOOD, GOOD FEELING</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Our menu</a><a href="#story">Our story</a><button class="nav-link" id="history-link">My orders</button>
+    </nav>
+    <div class="header-actions">
+      <label class="currency-picker" for="currency-select"><span>Currency</span><select id="currency-select" aria-label="Choose display currency" disabled><option>USD</option></select></label>
+      <button class="text-button" id="account-button">Sign in</button>
+      <button class="cart-button" id="cart-open" aria-label="Open shopping basket">Basket <span id="cart-count">0</span></button>
+      <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <div class="currency-note" id="currency-note" aria-live="polite"></div>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> GOOD FOOD, GATHERED WELL</div>
+        <h1>Made with love.<br><em>Served with soul.</em></h1>
+        <p>From Sunday-table comfort to faraway flavours, find something that feels like a little celebration.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explore the menu <span>↗</span></a><span class="delivery-note"><span class="delivery-icon">◷</span> At your door in 30–45 min</span></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>J</span><span>M</span><span>A</span><span>+</span></div><div><strong>4.9 out of 5</strong><small>Loved by our community</small></div><span class="proof-stars">★★★★★</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"></div><div class="hero-photo-caption"><span>THE SAWVERA TABLE</span><strong>There’s always room for one more.</strong></div>
+        <div class="round-stamp"><span>GOOD FOOD · GOOD MOOD ·</span><strong>✳</strong></div>
+        <div class="hero-scribble">Made fresh,<br>just for you <span>↘</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 — 03</span><div class="hero-progress"><i></i></div><span>SCROLL TO FEEL GOOD ↓</span></div>
+    </section>
+
+    <section class="category-strip" aria-label="Food categories">
+      <div><span>✳</span> A WORLD OF GOODNESS</div>
+      <button data-category="All" class="category-chip active">Everything <span>09</span></button>
+      <button data-category="African" class="category-chip">African <span>03</span></button>
+      <button data-category="Western" class="category-chip">Western <span>03</span></button>
+      <button data-category="Asian" class="category-chip">Asian <span>03</span></button>
+      <a href="#menu" class="view-all">View all dishes ↗</a>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> SOMETHING DELICIOUS AWAITS</div><h2>A good day starts<br><em>with a good plate.</em></h2></div><p>Thoughtful ingredients. Recipes with a story.<br>Every dish is made fresh, just for you.</p></div>
+      <div class="menu-toolbar"><span id="menu-label">ALL THE GOOD THINGS <b>09</b></span><div class="menu-sort">SORT BY <select id="sort-select" aria-label="Sort menu"><option value="popular">Our favourites</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
+      <div class="food-grid" id="food-grid"><div class="loading-card">Setting the table...</div></div>
+      <div class="menu-endnote"><span>✳</span> All good things are made fresh to order <span>✳</span></div>
+    </section>
+
+    <section class="story-section" id="story"><div class="story-image"></div><div class="story-copy"><div class="eyebrow"><span></span> A NOTE FROM OUR KITCHEN</div><h2>Food tastes better<br>when it feels like <em>home.</em></h2><p>SAWVERA was born around a table where recipes travelled, stories were shared and nobody left hungry. We bring that same warmth to every dish we make.</p><a class="story-link" href="#menu">A little more about us <span>↗</span></a><div class="signature">Made with care, every time <b>♥</b></div></div></section>
+
+    <section class="newsletter"><div><span class="newsletter-star">✳</span><h2>A little love in<br>your inbox.</h2><p>New dishes, good stories, and a treat for your first order.</p></div><form id="newsletter-form"><label for="newsletter-email">YOUR EMAIL ADDRESS</label><div class="newsletter-input"><input id="newsletter-email" type="email" placeholder="you@example.com" required><button aria-label="Subscribe">↗</button></div><small>No spam. Just the good stuff.</small></form></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SAWVERA<small>GOOD FOOD, GOOD FEELING</small></span></a><p>Good food brings us together.<br><span>© <span id="year"></span> SAWVERA. Made with love.</span></p><div><a href="#menu">Menu</a><a href="#story">Our story</a><a href="mailto:hello@sawvera.com">Say hello</a></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your basket" aria-hidden="true"><div class="drawer-header"><div><span class="eyebrow">YOUR LITTLE FEAST</span><h2>Your basket</h2></div><button class="icon-button" data-close aria-label="Close basket">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div><p>Delivery calculated at checkout</p><button class="button button-dark full-button" id="checkout-button">Continue to checkout <span>↗</span></button><button class="continue-shopping" data-close>Keep looking around</button></div></aside>
+
+  <div class="modal-backdrop" id="modal-backdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="icon-button modal-close" id="modal-close" aria-label="Close dialog">×</button><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
